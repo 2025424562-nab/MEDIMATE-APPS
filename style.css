@@ -1,0 +1,74 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f7f3;
+    color: #263b30;
+}
+
+header {
+    background: #248b60;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+main {
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.welcome {
+    background: #d9f0e2;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    margin-bottom: 12px;
+    color: #18734b;
+}
+
+.medicine {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.medicine h2 {
+    margin-bottom: 15px;
+}
+
+button {
+    background: #248b60;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #176b47;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+}
